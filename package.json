@@ -9,7 +9,7 @@
     "local": "env $(cat ./env/local.env) ",
     "start": "docker-compose -f compose/base.yml -f compose/dev.yml up --build --remove-orphans",
     "stop": "docker-compose -f compose/base.yml -f compose/dev.yml down --rmi=local --volumes",
-    "start:dev": "npm run local nodemon index.js",
+    "start:dev": "npm run local -- node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Ligerzero (liger@ligerzerogaming.com)",
